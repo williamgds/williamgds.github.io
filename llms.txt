@@ -1,0 +1,18 @@
+# Guillermo Gómez de Salazar
+
+> Enterprise automation consultant and solutions architect. Currently working at Maisa on agentic automation, with experience in process mining, document processing, system integration, technical presales and training.
+
+## Professional profile
+
+- [Spanish profile](index.html): Professional experience, selected projects, skills, biography and contact.
+- [English profile](en.html): English version of the same professional profile.
+
+## Selected work
+
+- [Maisa, Roboyo, Weber Group and Dominion](en.html#proyectos)
+- [Areas of expertise](en.html#trabajo)
+- [Education and certifications](en.html#sobre-mi)
+
+## Contact
+
+- [Contact and independent consulting](en.html#contacto)
